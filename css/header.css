@@ -1,0 +1,50 @@
+@font-face {
+    font-family: 'Cloister';
+    src: url('CloisterBlack-Light.woff2') format('woff2'),
+        url('CloisterBlack-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #01000d, #090042);
+    padding: 30px 40px;
+    }
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Cloister';
+    font-size: 90px;
+    color: white;
+}
+    
+#pttptt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    height: 100%; 
+    max-height: 100%; 
+    background: linear-gradient(90deg, #01000d, #090042);
+    }
+
+    .header img {
+        height: 140px;
+        max-width: 100%;
+    }
+
+    #musica-fundo {
+        display: none;
+    }
